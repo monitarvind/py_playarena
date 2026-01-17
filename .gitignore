@@ -1,0 +1,106 @@
+##############################
+# Python / FastAPI / Jupyter
+##############################
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+*.pyd
+*.dll
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.nox/
+.tox/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Logs / runtime
+*.log
+logs/
+*.out
+
+# Local databases / caches
+*.sqlite3
+*.db
+
+##############################
+# Virtual environments
+##############################
+.venv/
+venv/
+ENV/
+env/
+.env/
+
+# Your local env folder that Git is currently picking up
+.py_ipynb/
+
+# Another local venv inside the FASTAPI folder (should not be committed)
+FASTAPI/.fastapi/
+
+##############################
+# OS / tooling (Windows)
+##############################
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Python on Windows
+pip-log.txt
+pip-delete-this-directory.txt
+
+##############################
+# Project-specific
+##############################
+# Local data files that are likely generated
+firstlog*.txt
+firstlog*.json
